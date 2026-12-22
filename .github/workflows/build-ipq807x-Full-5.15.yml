@@ -8,7 +8,7 @@
 # Description: Build OpenWrt using GitHub Actions
 #
 
-name: Build IPQ807x Full OpenWRT (K5.15)
+name: Build OpenWrt
 
 on:
   repository_dispatch:
@@ -18,9 +18,6 @@ on:
         description: 'SSH connection to Actions'
         required: false
         default: 'false'
-        
-  schedule:
-    - cron: 37 3 * * 5
 
 env:
   REPO_URL: https://github.com/robimarko/openwrt
@@ -35,7 +32,6 @@ env:
   UPLOAD_WETRANSFER: false
   UPLOAD_RELEASE: true
   TZ: Europe/Madrid
-i
 
 jobs:
   build:
